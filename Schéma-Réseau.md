@@ -1,1 +1,1 @@
-#ett
+![schemaReseau](https://github.com/he201287/SMILe_SuperMarketIndoorLocation/blob/master/img/Capture.PNG)
