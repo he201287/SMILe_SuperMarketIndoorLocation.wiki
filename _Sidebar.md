@@ -1,3 +1,0 @@
-#ezzeg
-#erherh
-#reerhgerhr
