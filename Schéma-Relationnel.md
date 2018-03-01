@@ -1,1 +1,1 @@
-# Rel
+![rel](https://github.com/he201287/SMILe_SuperMarketIndoorLocation/blob/master/img/SMILe_Sch%C3%A9ma-relationnel.png)
